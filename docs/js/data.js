@@ -24,6 +24,7 @@ window.PORTFOLIO_DATA = {
     whatsapp: "https://wa.me/6281384548488",
     whatsappDisplay: "+62 813-8454-8488",
     cvPdf: "https://derisiswara.github.io/cv/cv.pdf?v=202612",
+    cvAcademicPdf: "https://derisiswara.github.io/cv/cv_academic_en.pdf?v=202612",
     links: {
       scholar: "https://scholar.google.co.id/citations?user=NNhhI5IAAAAJ&hl=en",
       github: "https://github.com/derisiswara",

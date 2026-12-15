@@ -615,9 +615,9 @@
       </ul>
 
       <div class="ec-no-print" style="display:flex; gap:10px; flex-wrap:wrap; margin-top:20px;">
-        <a href="${escapeHtml(p.cvPdf)}" target="_blank" rel="noopener" class="ec-btn ec-btn--yellow">Download Official CV PDF ↗</a>
-        <button type="button" class="ec-btn ec-btn--sage" id="print-cv-btn">Print Summary</button>
-        <button type="button" class="ec-btn ec-btn--cream" id="cv-copy-email">Copy Email</button>
+        <a href="${escapeHtml(p.cvPdf)}" target="_blank" rel="noopener" class="ec-btn ec-btn--yellow">Concise CV (2p PDF) ↗</a>
+        ${p.cvAcademicPdf ? `<a href="${escapeHtml(p.cvAcademicPdf)}" target="_blank" rel="noopener" class="ec-btn ec-btn--sage">Full Academic CV (4p PDF) ↗</a>` : ""}
+        <button type="button" class="ec-btn ec-btn--cream" id="print-cv-btn">Print Summary</button>
       </div>
     `;
 
