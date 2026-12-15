@@ -313,7 +313,7 @@
       </a>
       <a class="ec-contact-row" href="${escapeHtml(p.links.github)}" target="_blank" rel="noopener">
         <span>GitHub (@derisiswara)</span>
-        <span class="ec-contact-row__sub">45 Public Repos &amp; R Packages ↗</span>
+        <span class="ec-contact-row__sub">Curated Repos &amp; R Packages ↗</span>
       </a>
       <a class="ec-contact-row" href="${escapeHtml(p.links.linkedin)}" target="_blank" rel="noopener">
         <span>LinkedIn</span>

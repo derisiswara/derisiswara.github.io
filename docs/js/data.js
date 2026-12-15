@@ -33,7 +33,7 @@ window.PORTFOLIO_DATA = {
     stats: [
       { value: "6+", label: "Years Empirical Work" },
       { value: "8", label: "Papers, Conf & Books" },
-      { value: "45", label: "Public GitHub Repos" }
+      { value: "33", label: "Curated GitHub Repos" }
     ],
     toolkit: [
       "R (Advanced)",
@@ -170,7 +170,7 @@ window.PORTFOLIO_DATA = {
         primaryLabel: "Read Paper (DOI) ↗",
         primaryUrl: "https://doi.org/10.15294/sji.v11i3.4067",
         codeLabel: "GitHub Notebooks ↗",
-        codeUrl: "https://github.com/derisiswara/early-stock-crash-detection-rnns-tree"
+        codeUrl: "https://github.com/derisiswara/asean5-stock-crash-early-warning"
       }
     },
     {
@@ -239,7 +239,7 @@ window.PORTFOLIO_DATA = {
     {
       year: "2024",
       citation: "Outlier Detection Study in Banking Report Data (Bank Indonesia, 100K+ records, 7+ methods) & Socio-Economic Impact of Subsidized Fuel Restrictions via SUSENAS Microsimulation (PT Pertamina).",
-      url: "https://derisiswara.github.io/outliers_analysis/"
+      url: "https://derisiswara.github.io/bi-banking-outlier-analysis/"
     },
     {
       year: "2023",
@@ -418,7 +418,7 @@ window.PORTFOLIO_DATA = {
       tag: "University Course",
       title: "Machine Learning & Probabilitas Statistika",
       org: "Perbanas Institute · Python, R & Quarto Labs",
-      url: "https://derisiswara.github.io/machinelearning-perbanas/"
+      url: "https://derisiswara.github.io/course-machine-learning/"
     },
     {
       date: "2026",
@@ -439,7 +439,7 @@ window.PORTFOLIO_DATA = {
       tag: "Central Bank",
       title: "Studi Anomali & Analisis Outlier Data Perbankan",
       org: "Bank Indonesia · 7+ Statistical Methods",
-      url: "https://derisiswara.github.io/outliers_analysis/"
+      url: "https://derisiswara.github.io/bi-banking-outlier-analysis/"
     },
     {
       date: "2025",
