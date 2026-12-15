@@ -624,14 +624,18 @@
     $("#cv-modal").classList.add("is-open");
     document.body.style.overflow = "hidden";
 
-    $("#print-cv-btn").addEventListener("click", () => window.print());
-    $("#cv-copy-email").addEventListener("click", () => {
-      if (navigator.clipboard) {
-        navigator.clipboard.writeText(p.email).then(() => showToast(`Copied ${p.email}!`));
-      } else {
-        showToast(p.email);
-      }
-    });
+    const printBtn = $("#print-cv-btn");
+    if (printBtn) printBtn.addEventListener("click", () => window.print());
+    const copyBtn = $("#cv-copy-email");
+    if (copyBtn) {
+      copyBtn.addEventListener("click", () => {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(p.email).then(() => showToast(`Copied ${p.email}!`));
+        } else {
+          showToast(p.email);
+        }
+      });
+    }
   }
 
   function closeAllModals() {
