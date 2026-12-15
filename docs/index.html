@@ -1,893 +1,383 @@
-<!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deri Siswara — Econometrician · Lecturer &amp; Researcher</title>
+  <meta name="description" content="Personal portfolio of Deri Siswara — Economist who codes. Applied econometrics, causal inference, machine learning, and empirical policy research in R, Python, and Stata.">
 
-<meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.36">
+  <!-- Google Fonts -->
+  <link rel="icon" href="static/img/logods2.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" href="static/img/logods2.webp">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:wght@400;600;700&family=Fraunces:ital,opsz,wght@1,9..144,600&family=JetBrains+Mono:wght@500;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <!-- KaTeX for publication-grade LaTeX mathematical typesetting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
 
-<meta name="description" content="Dosen dan Peneliti">
-
-<title>Deri Siswara</title>
-<style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
-code{white-space: pre-wrap;}
-span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
-div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
-ul.task-list{list-style: none;}
-ul.task-list li input[type="checkbox"] {
-  width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
-  vertical-align: middle;
-}
-</style>
-
-
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
-<link href="./static/img/logods2.webp" rel="icon">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-b400cfba7be9b0138bd7923a65e606fe.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-a4b05a87dad0e21ee3dc1bef00a1d56f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-b400cfba7be9b0138bd7923a65e606fe.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-620c60d35f7f77fb9856e669643d080b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-d800d0f4744a65c22fceeb29213b2edf.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-620c60d35f7f77fb9856e669643d080b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
-<link href="site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
-<link href="site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
-<link href="site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
-<script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
-  "copy-button": false,
-  "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
-  "limit": 50,
-  "keyboard-shortcut": [
-    "f",
-    "/",
-    "s"
-  ],
-  "show-item-context": false,
-  "language": {
-    "search-no-results-text": "Tidak ada hasil",
-    "search-matching-documents-text": "dokumen cocok",
-    "search-copy-link-title": "Salin tautan untuk mencari",
-    "search-hide-matches-text": "Sembunyikan kecocokan lainnya",
-    "search-more-match-text": "kecocokan lainnya di dokumen ini",
-    "search-more-matches-text": "kecocokan lainnya di dokumen ini",
-    "search-clear-button-title": "Hapus",
-    "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Batal",
-    "search-submit-button-title": "Kirim",
-    "search-label": "Mencari"
-  }
-}</script>
-
-
-<link rel="stylesheet" href="static/html/home.css">
-<meta property="og:title" content="Deri Siswara">
-<meta property="og:description" content="Dosen dan Peneliti">
-<meta property="og:image" content="https://derisiswara.github.io/static/img/Picture2.png">
-<meta property="og:site_name" content="Deri Siswara">
-<meta property="og:image:height" content="724">
-<meta property="og:image:width" content="724">
+  <link rel="stylesheet" href="css/styles.css?v=5">
 </head>
+<body>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
-    const toggleBodyColorMode = (bsSheetEl) => {
-      const mode = bsSheetEl.getAttribute("data-mode");
-      const bodyEl = window.document.querySelector("body");
-      if (mode === "dark") {
-        bodyEl.classList.add("quarto-dark");
-        bodyEl.classList.remove("quarto-light");
-      } else {
-        bodyEl.classList.add("quarto-light");
-        bodyEl.classList.remove("quarto-dark");
-      }
-    }
-    const toggleBodyColorPrimary = () => {
-      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
-      if (bsSheetEl) {
-        toggleBodyColorMode(bsSheetEl);
-      }
-    }
-    const setColorSchemeToggle = (alternate) => {
-      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
-      for (let i=0; i < toggles.length; i++) {
-        const toggle = toggles[i];
-        if (toggle) {
-          if (alternate) {
-            toggle.classList.add("alternate");
-          } else {
-            toggle.classList.remove("alternate");
-          }
-        }
-      }
-    };
-    const toggleColorMode = (alternate) => {
-      // Switch the stylesheets
-      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
-      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
-      manageTransitions('#quarto-margin-sidebar .nav-link', false);
-      if (alternate) {
-        // note: dark is layered on light, we don't disable primary!
-        enableStylesheet(alternateStylesheets);
-        for (const sheetNode of alternateStylesheets) {
-          if (sheetNode.id === "quarto-bootstrap") {
-            toggleBodyColorMode(sheetNode);
-          }
-        }
-      } else {
-        disableStylesheet(alternateStylesheets);
-        enableStylesheet(primaryStylesheets)
-        toggleBodyColorPrimary();
-      }
-      manageTransitions('#quarto-margin-sidebar .nav-link', true);
-      // Switch the toggles
-      setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
-      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
-        manageTransitions("body", false);
-        window.scrollTo(0, 1);
-        setTimeout(() => {
-          window.scrollTo(0, 0);
-          manageTransitions("body", true);
-        }, 40);
-      }
-    }
-    const disableStylesheet = (stylesheets) => {
-      for (let i=0; i < stylesheets.length; i++) {
-        const stylesheet = stylesheets[i];
-        stylesheet.rel = 'disabled-stylesheet';
-      }
-    }
-    const enableStylesheet = (stylesheets) => {
-      for (let i=0; i < stylesheets.length; i++) {
-        const stylesheet = stylesheets[i];
-        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
-          stylesheet.rel = 'stylesheet';
-        }
-      }
-    }
-    const manageTransitions = (selector, allowTransitions) => {
-      const els = window.document.querySelectorAll(selector);
-      for (let i=0; i < els.length; i++) {
-        const el = els[i];
-        if (allowTransitions) {
-          el.classList.remove('notransition');
-        } else {
-          el.classList.add('notransition');
-        }
-      }
-    }
-    const isFileUrl = () => {
-      return window.location.protocol === 'file:';
-    }
-    const hasAlternateSentinel = () => {
-      let styleSentinel = getColorSchemeSentinel();
-      if (styleSentinel !== null) {
-        return styleSentinel === "alternate";
-      } else {
-        return false;
-      }
-    }
-    const setStyleSentinel = (alternate) => {
-      const value = alternate ? "alternate" : "default";
-      if (!isFileUrl()) {
-        window.localStorage.setItem("quarto-color-scheme", value);
-      } else {
-        localAlternateSentinel = value;
-      }
-    }
-    const getColorSchemeSentinel = () => {
-      if (!isFileUrl()) {
-        const storageValue = window.localStorage.getItem("quarto-color-scheme");
-        return storageValue != null ? storageValue : localAlternateSentinel;
-      } else {
-        return localAlternateSentinel;
-      }
-    }
-    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
-      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
-      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
-      let newTheme = '';
-      if(authorPrefersDark) {
-        newTheme = isAlternate ? baseTheme : alternateTheme;
-      } else {
-        newTheme = isAlternate ? alternateTheme : baseTheme;
-      }
-      const changeGiscusTheme = () => {
-        // From: https://github.com/giscus/giscus/issues/336
-        const sendMessage = (message) => {
-          const iframe = document.querySelector('iframe.giscus-frame');
-          if (!iframe) return;
-          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
-        }
-        sendMessage({
-          setConfig: {
-            theme: newTheme
-          }
-        });
-      }
-      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
-      if (isGiscussLoaded) {
-        changeGiscusTheme();
-      }
-    };
-    const authorPrefersDark = false;
-    const darkModeDefault = authorPrefersDark;
-      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
-      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
-    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
-    // Dark / light mode switch
-    window.quartoToggleColorScheme = () => {
-      // Read the current dark / light value
-      let toAlternate = !hasAlternateSentinel();
-      toggleColorMode(toAlternate);
-      setStyleSentinel(toAlternate);
-      toggleGiscusIfUsed(toAlternate, darkModeDefault);
-      window.dispatchEvent(new Event('resize'));
-    };
-    // Switch to dark mode if need be
-    if (hasAlternateSentinel()) {
-      toggleColorMode(true);
-    } else {
-      toggleColorMode(false);
-    }
-  </script>
-
-<div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
-      <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Deri Siswara</span>
-    </a>
+  <!-- Top Sunlit Amber Announcement Bar -->
+  <div class="ec-announce">
+    <div class="ec-container ec-announce__inner">
+      <span class="ec-announce__dot" aria-hidden="true"></span>
+      <span id="announce-text">Data Research Analyst at Bank Indonesia · Adjunct Lecturer at Perbanas Institute</span>
+      <span>·</span>
+      <a href="#contact" class="ec-announce__link">Say hello →</a>
+    </div>
   </div>
-            <div id="quarto-search" class="" title="Mencari"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-  <span class="navbar-toggler-icon"></span>
-</button>
-          <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link active" href="./index.html" aria-current="page"> 
-<span class="menu-text">About</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./layanan/index.html"> 
-<span class="menu-text">Layanan Data</span></a>
-  </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-blog--proyek" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Blog &amp; Proyek</span>
-    </a>
-    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-blog--proyek">    
-        <li>
-    <a class="dropdown-item" href="./tulisan/index.html"><i class="bi bi-journal-text" role="img">
-</i> 
- <span class="dropdown-text">Blog</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./projects/index.html"><i class="bi bi-clipboard-data" role="img">
-</i> 
- <span class="dropdown-text">Proyek</span></a>
-  </li>  
-    </ul>
-  </li>
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-tutorial" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Tutorial</span>
-    </a>
-    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-tutorial">    
-        <li>
-    <a class="dropdown-item" href="./tutorial/r/index.html"><i class="bi bi-r-circle" role="img">
-</i> 
- <span class="dropdown-text">R</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./tutorial/python/index.html"><i class="bi bi-filetype-py" role="img">
-</i> 
- <span class="dropdown-text">Python</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./tutorial/stata/index.html"><i class="bi bi-database" role="img">
-</i> 
- <span class="dropdown-text">STATA</span></a>
-  </li>  
-    </ul>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="./materi/index.html"> 
-<span class="menu-text">Presentasi &amp; Kuliah</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="https://derisiswara.github.io/cv/cv.pdf"> 
-<span class="menu-text">CV</span></a>
-  </li>  
-</ul>
-          </div> <!-- /navcollapse -->
-            <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Alihkan mode gelap"><i class="bi"></i></a>
-</div>
-      </div> <!-- /container-fluid -->
+
+  <!-- Sticky White Topbar -->
+  <header class="ec-topbar">
+    <div class="ec-topbar__inner">
+      <a href="#home" class="ec-logo" id="brand-logo" aria-label="Home">
+        deri<span class="ec-logo__dot">.</span>econ
+      </a>
+
+      <nav class="ec-nav" aria-label="Primary Navigation">
+        <a href="#home" class="ec-nav__link is-active" data-nav="home">Home</a>
+        <a href="#research" class="ec-nav__link" data-nav="research">Research</a>
+        <a href="#about" class="ec-nav__link" data-nav="about">About</a>
+        <a href="#playbook" class="ec-nav__link" data-nav="playbook">Playbook</a>
+        <a href="#teaching" class="ec-nav__link" data-nav="teaching">Teaching</a>
+        <a href="#contact" class="ec-nav__link" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="ec-topbar__actions">
+        <button type="button" class="ec-btn ec-btn--sage ec-topbar__cta-desktop" data-open-cv>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="12" y1="18" x2="12" y2="12"/>
+            <polyline points="9 15 12 18 15 15"/>
+          </svg>
+          View CV
+        </button>
+
+        <button type="button" class="ec-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="ec-mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#home" class="ec-nav__link">Home</a>
+      <a href="#research" class="ec-nav__link">Research</a>
+      <a href="#about" class="ec-nav__link">About</a>
+      <a href="#playbook" class="ec-nav__link">Econometric Playbook</a>
+      <a href="#teaching" class="ec-nav__link">Teaching &amp; Notes</a>
+      <a href="#contact" class="ec-nav__link">Contact</a>
+      <button type="button" class="ec-btn ec-btn--sage" data-open-cv>View / Download CV</button>
     </nav>
-</header>
-<!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
-<!-- sidebar -->
-<!-- margin-sidebar -->
-    
-<!-- main -->
-<main class="content column-page" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+  </header>
 
+  <main>
+    <!-- ================================================================
+         1. HERO SECTION — Full-Bleed Framed Hand-Drawn Slideshow
+         ================================================================ -->
+    <section id="home" class="ec-hero">
+      <div class="ec-container">
+        <div class="ec-hero__stage" id="hero-stage">
+          <!-- Slides injected by js/app.js -->
+          <div class="ec-hero__controls" aria-label="Slideshow controls">
+            <button type="button" class="ec-arrow-btn" id="slide-prev" aria-label="Previous slide">←</button>
+            <div class="ec-hero__dots" id="hero-dots" role="tablist" aria-label="Select slide"></div>
+            <button type="button" class="ec-arrow-btn" id="slide-next" aria-label="Next slide">→</button>
+          </div>
+        </div>
 
+        <!-- Flanked Animated Inline SVGs + Quick Empirical Stats -->
+        <div class="ec-flank-strip">
+          <div class="ec-flank-card">
+            <svg width="64" height="46" viewBox="0 0 64 46" fill="none" aria-hidden="true">
+              <path d="M6 40 L6 6 M6 40 L58 40" stroke="#1E2A24" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M10 34 C22 28, 34 20, 54 10" stroke="#C95B34" stroke-width="3" stroke-linecap="round" class="ec-anim-draw"/>
+              <circle cx="16" cy="30" r="3" fill="#1E2A24"/>
+              <circle cx="28" cy="27" r="3" fill="#F5CA45" stroke="#1E2A24" stroke-width="1.5"/>
+              <circle cx="38" cy="18" r="3" fill="#1E2A24"/>
+              <circle cx="50" cy="13" r="3.2" fill="#1F6E5C" stroke="#1E2A24" stroke-width="1.5" class="ec-anim-float"/>
+            </svg>
+            <div>
+              <div class="ec-flank-card__title ec-flank-card__math" id="hero-math-eq" data-latex="\mathbb{E}[Y \mid \operatorname{do}(X)] \neq \mathbb{E}[Y \mid X]">E[Y | do(X)] ≠ E[Y | X]</div>
+              <div class="ec-flank-card__sub">Identification before estimation</div>
+            </div>
+          </div>
 
+          <div class="ec-stats-row" id="hero-stats">
+            <!-- Stats injected by js/app.js -->
+          </div>
 
+          <div class="ec-flank-card ec-flank-card--right">
+            <div>
+              <div class="ec-flank-card__title">Economist who codes</div>
+              <div class="ec-flank-card__sub">R · Python · Stata · Quarto</div>
+            </div>
+            <svg width="64" height="46" viewBox="0 0 64 46" fill="none" aria-hidden="true">
+              <circle cx="12" cy="23" r="8" fill="#F5CA45" stroke="#1E2A24" stroke-width="2.2"/>
+              <circle cx="33" cy="12" r="8" fill="#9AC4A9" stroke="#1E2A24" stroke-width="2.2" class="ec-anim-float"/>
+              <circle cx="52" cy="31" r="8" fill="#C5DFEC" stroke="#1E2A24" stroke-width="2.2"/>
+              <path d="M19 19 L25 16 M40 16 L46 25" stroke="#1E2A24" stroke-width="2.3" stroke-linecap="round"/>
+              <text x="9" y="26" font-size="9" font-weight="700" fill="#1E2A24" font-family="monospace">Z</text>
+              <text x="30" y="15" font-size="9" font-weight="700" fill="#1E2A24" font-family="monospace">X</text>
+              <text x="49" y="34" font-size="9" font-weight="700" fill="#1E2A24" font-family="monospace">Y</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<div class="hero-section">
-  <img src="static/img/Picture2.png" class="hero-photo" alt="Deri Siswara">
-  <div class="hero-name">Deri Siswara</div>
-  <div class="hero-tagline">Dosen dan Peneliti</div>
-  
-  <div class="hero-pills">
-    <span class="hero-pill"><i class="fa-solid fa-chart-line"></i> Ekonometrika</span>
-    <span class="hero-pill"><i class="fa-solid fa-brain"></i> Data Analysis</span>
-    <span class="hero-pill"><i class="fa-solid fa-database"></i> AI &amp; Machine Learning</span>
-  </div>
-
-  <div class="hero-cta">
-    <a href="layanan/index.html" class="btn-primary-custom">Layanan Data</a>
-    <a href="materi/index.html" class="btn-outline-custom">Presentasi &amp; Kuliah</a>
-  </div>
-
-  <div class="social-links">
-    <a href="https://github.com/derisiswara" title="GitHub"><i class="fa-brands fa-github"></i></a>
-    <a href="https://www.linkedin.com/in/derisiswara/" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-    <a href="https://scholar.google.co.id/citations?user=NNhhI5IAAAAJ&amp;hl=en" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
-    <a href="mailto:derisiswarads@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
-  </div>
-</div>
-
-<div class="about-section">
-  <h2 class="anchored">Tentang Saya</h2>
-  <p>
-    S1 Ilmu Ekonomi, S2 Statistika. 5+ tahun pengalaman dalam ekonometrika, machine learning, riset akademik, dan analisis kebijakan lintas sektor/institusi — mencakup ekonomi regional, pasar keuangan, pemodelan prediktif, dan evaluasi dampak. Menguasai R, Python, dan STATA. Aktif sebagai pengajar dan praktisi.
-  </p>
-</div>
-
-<div class="featured-section">
-  <h2 class="anchored">Jelajahi</h2>
-  <div class="featured-grid">
-    
-    <div class="featured-card">
-      <div class="card-label">Blog</div>
-      <div class="card-title">Tulisan &amp; Analisis</div>
-      <div class="card-desc">Tulisan seputar ekonometrika, AI &amp; machine learning, analisis data, dan tools olah data.</div>
-      <a href="tulisan/index.html" class="card-link">Lihat Semua →</a>
-    </div>
-
-    <div class="featured-card">
-      <div class="card-label">Tutorial</div>
-      <div class="card-title">R, Python &amp; STATA</div>
-      <div class="card-desc">Tutorial bahasa pemrograman untuk analisis data.</div>
-      <div style="margin-top: 1rem; display: flex; gap: 1rem; flex-wrap: wrap;">
-        <a href="tutorial/r/index.html" class="card-link">R →</a>
-        <a href="tutorial/python/index.html" class="card-link">Python →</a>
-        <a href="tutorial/stata/index.html" class="card-link">STATA →</a>
+    <!-- ================================================================
+         2. SCROLLING AMBER MARQUEE
+         ================================================================ -->
+    <div class="ec-marquee" aria-hidden="true">
+      <div class="ec-marquee__track">
+        <div class="ec-marquee__group">
+          <span>Econometrics</span><span class="ec-marquee__sep">✦</span>
+          <span>Causal Inference</span><span class="ec-marquee__sep">✦</span>
+          <span>Machine Learning</span><span class="ec-marquee__sep">✦</span>
+          <span>Spatial Analysis</span><span class="ec-marquee__sep">✦</span>
+          <span>Time Series &amp; NARDL</span><span class="ec-marquee__sep">✦</span>
+          <span>Survey Analytics</span><span class="ec-marquee__sep">✦</span>
+          <span>R · Python · Stata</span><span class="ec-marquee__sep">✦</span>
+        </div>
+        <div class="ec-marquee__group">
+          <span>Econometrics</span><span class="ec-marquee__sep">✦</span>
+          <span>Causal Inference</span><span class="ec-marquee__sep">✦</span>
+          <span>Machine Learning</span><span class="ec-marquee__sep">✦</span>
+          <span>Spatial Analysis</span><span class="ec-marquee__sep">✦</span>
+          <span>Time Series &amp; NARDL</span><span class="ec-marquee__sep">✦</span>
+          <span>Survey Analytics</span><span class="ec-marquee__sep">✦</span>
+          <span>R · Python · Stata</span><span class="ec-marquee__sep">✦</span>
+        </div>
       </div>
     </div>
 
-    <div class="featured-card">
-      <div class="card-label">Presentasi &amp; Kuliah</div>
-      <div class="card-title">Slides &amp; Materi</div>
-      <div class="card-desc">Materi presentasi, kuliah, seminar, dan workshop.</div>
-      <a href="materi/index.html" class="card-link">Lihat Semua →</a>
-    </div>
+    <!-- ================================================================
+         3. SELECTED RESEARCH, BOOKS & OPEN SOURCE (Sky Blue Band)
+         ================================================================ -->
+    <section id="research" class="ec-band ec-band--blue">
+      <div class="ec-container">
+        <div class="ec-section-head">
+          <div>
+            <span class="ec-kicker">Current Lineup</span>
+            <h2 class="ec-heading">Selected Research &amp; Work</h2>
+            <p class="ec-lead">Peer-reviewed publications, policy studies for Bank Indonesia, Kemendag, KPPU &amp; Pertamina, IPB Press textbooks, and open-source R packages — click any card to inspect the equation &amp; links.</p>
+          </div>
 
-    <div class="featured-card">
-      <div class="card-label">Proyek</div>
-      <div class="card-title">Riset &amp; Proyek</div>
-      <div class="card-desc">Proyek riset di bidang lintas sektor dan institusi.</div>
-      <a href="projects/index.html" class="card-link">Lihat Semua →</a>
-    </div>
+          <div class="ec-filters" id="project-filters" role="group" aria-label="Filter research by topic">
+            <button type="button" class="ec-filter-btn is-active" data-filter="all">All</button>
+            <button type="button" class="ec-filter-btn" data-filter="publications">Publications</button>
+            <button type="button" class="ec-filter-btn" data-filter="policy">Policy Research</button>
+            <button type="button" class="ec-filter-btn" data-filter="books">Books</button>
+            <button type="button" class="ec-filter-btn" data-filter="opensource">Open Source</button>
+          </div>
+        </div>
 
-    <div class="featured-card">
-      <div class="card-label">Profil</div>
-      <div class="card-title">CV &amp; Publikasi</div>
-      <div class="card-desc">CV akademik lengkap dan profil Google Scholar.</div>
-      <div style="margin-top: 1rem; display: flex; gap: 1rem;">
-        <a href="https://derisiswara.github.io/cv/cv.pdf" class="card-link">CV (PDF) →</a>
-        <a href="https://scholar.google.co.id/citations?user=NNhhI5IAAAAJ&amp;hl=en" class="card-link">Google Scholar →</a>
+        <div class="ec-projects-grid" id="projects-grid">
+          <!-- Cards rendered by js/app.js -->
+        </div>
+
+        <!-- Compact archive strip for additional publications -->
+        <div id="more-pubs-wrap" style="margin-top: 28px;"></div>
       </div>
+    </section>
 
+    <!-- ================================================================
+         4. ABOUT ME & EXPERIENCE (Deep Forest-Espresso Band)
+         ================================================================ -->
+    <section id="about" class="ec-band ec-band--ink">
+      <div class="ec-container">
+        <div class="ec-section-head">
+          <div>
+            <span class="ec-kicker">About Me</span>
+            <h2 class="ec-heading">Behind the Estimators</h2>
+          </div>
+        </div>
+
+        <div class="ec-about-grid">
+          <div class="ec-portrait-wrap">
+            <div class="ec-portrait-frame" id="about-portrait"></div>
+            <div class="ec-portrait-note" id="about-quote">
+              “Every dataset is a noisy echo of human choices — my job is listening carefully without fooling myself.”
+            </div>
+          </div>
+
+          <div class="ec-about-copy">
+            <div id="about-bio"></div>
+            <div class="ec-toolkit" id="about-toolkit" aria-label="Software and Tools"></div>
+            <div class="ec-timeline" id="about-timeline"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         5. ECONOMETRIC PLAYBOOK (Sunlit Amber Band + Tilted Card!)
+         ================================================================ -->
+    <section id="playbook" class="ec-band ec-band--yellow">
+      <div class="ec-container">
+        <div class="ec-playbook-grid">
+          <div>
+            <span class="ec-kicker">Interactive Method Guide</span>
+            <h2 class="ec-heading">My Econometric Playbook</h2>
+            <p class="ec-lead">
+              Just like dialing in a pour-over coffee recipe, credible inference depends on getting the assumptions, estimators, and diagnostics right. Pick one of my go-to methods to inspect the workflow:
+            </p>
+
+            <div class="ec-method-tabs" id="method-tabs" role="tablist" aria-label="Econometric methods">
+              <!-- Method pills injected by js/app.js -->
+            </div>
+
+            <div class="ec-ci-control">
+              <div class="ec-ci-control__head">
+                <span>Interactive Confidence Band</span>
+                <span id="ci-critical-label" style="color:var(--ec-accent-dk);">z* = 1.96 (α = 0.05)</span>
+              </div>
+              <div class="ec-ci-pills" id="ci-pills">
+                <button type="button" class="ec-ci-btn" data-ci="90">90% CI</button>
+                <button type="button" class="ec-ci-btn is-active" data-ci="95">95% CI</button>
+                <button type="button" class="ec-ci-btn" data-ci="99">99% CI</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Signature Tilted Specification Card -->
+          <div class="ec-playbook-card" id="playbook-card" aria-live="polite">
+            <!-- Rendered dynamically by js/app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         6. TEACHING, RESOURCES & COLLABORATION (Soft Sage Band)
+         ================================================================ -->
+    <section id="teaching" class="ec-band ec-band--sage">
+      <div class="ec-container">
+        <div class="ec-section-head">
+          <div>
+            <span class="ec-kicker">Teaching &amp; Open Materials</span>
+            <h2 class="ec-heading">Courses, Workshops &amp; Notes</h2>
+            <p class="ec-lead">Open Quarto lecture slides, RStudio &amp; SEM workshops, technical essays, and 21-part coding curricula in R, Python, and Stata.</p>
+          </div>
+        </div>
+
+        <div class="ec-teaching-grid" id="teaching-grid">
+          <!-- Courses rendered by js/app.js -->
+        </div>
+
+        <div class="ec-section-head" style="margin-bottom: 26px;">
+          <div>
+            <span class="ec-kicker">How It Works</span>
+            <h2 class="ec-heading">Ways We Can Collaborate</h2>
+          </div>
+        </div>
+
+        <div class="ec-services-grid" id="services-grid">
+          <!-- Services rendered by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         7. CONTACT BAND (Crisp White)
+         ================================================================ -->
+    <section id="contact" class="ec-band ec-band--white">
+      <div class="ec-container">
+        <div class="ec-contact-grid">
+          <div>
+            <span class="ec-kicker">Get In Touch</span>
+            <h2 class="ec-heading">Let’s Talk Data &amp; Causality</h2>
+            <p class="ec-lead">Have a policy dataset, research collaboration idea, econometrics workshop, or advisory inquiry? Drop a note or reach out directly below.</p>
+
+            <div class="ec-contact-links" id="contact-links">
+              <!-- Links rendered by js/app.js -->
+            </div>
+          </div>
+
+          <form class="ec-form-card" id="contact-form">
+            <div class="ec-field">
+              <label for="f-name">Your Name</label>
+              <input id="f-name" name="name" type="text" placeholder="e.g. Nadia Kusuma" required>
+            </div>
+            <div class="ec-field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" placeholder="nadia@institution.org" required>
+            </div>
+            <div class="ec-field">
+              <label for="f-topic">Topic</label>
+              <select id="f-topic" name="topic">
+                <option value="research">Research Collaboration / Co-authorship</option>
+                <option value="policy">Policy Evaluation &amp; Microsimulation</option>
+                <option value="ml">Forecasting / Causal Machine Learning</option>
+                <option value="workshop">R / Python / Stata Workshop or Lecture</option>
+                <option value="other">Just saying hello</option>
+              </select>
+            </div>
+            <div class="ec-field">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="message" rows="4" placeholder="Tell me briefly about your dataset, research question, or timeline..." required></textarea>
+            </div>
+            <button type="submit" class="ec-btn ec-btn--ink" style="width:100%;">
+              Send via Email / Inquiry →
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="ec-footer">
+    <div class="ec-container ec-footer__inner">
+      <div>
+        <div class="ec-footer__brand" id="footer-brand">deri.econ</div>
+        <div id="footer-meta">© 2026 Deri Siswara · Economist Who Codes · Bogor, Indonesia</div>
+      </div>
+      <div class="ec-footer__note">Hand-coded with vanilla HTML, CSS, JS &amp; KaTeX — zero bloat, maximum rigor.</div>
     </div>
+  </footer>
 
-    <div class="featured-card">
-      <div class="card-label">Portfolio</div>
-      <div class="card-title">One-Page Portfolio</div>
-      <div class="card-desc">Portofolio satu halaman yang menampilkan proyek dan pengalaman.</div>
-      <div style="margin-top: 1rem; display: flex; gap: 1rem;">
-        <a href="https://derisiswara.github.io/portfolios" class="card-link">Portfolio →</a>
-      </div>      
+  <!-- Bottom-Right Floating Action Button (Quick CV) -->
+  <button type="button" class="ec-fab" data-open-cv aria-label="Open Quick CV and Contact">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+      <polyline points="14 2 14 8 20 8"/>
+      <line x1="8" y1="13" x2="16" y2="13"/>
+      <line x1="8" y1="17" x2="13" y2="17"/>
+    </svg>
+  </button>
 
-    </div>
-
-  </div>
-</div>
-
-<div class="services-section">
-  <div class="services-inner">
-    <div class="services-icon"><i class="fa-solid fa-headset"></i></div>
-    <h2 class="anchored"><a href="layanan/index.html">Layanan Konsultasi dan Olah Data</a></h2>
-    <p>
-      Saya menyediakan layanan <strong>konsultasi dan data</strong> untuk kebutuhan riset, tugas akhir (skripsi/tesis/disertasi), maupun analisis data profesional. Metode yang tersedia meliputi ekonometrika, statistika, spasial, machine learning, dan lainnya.
-    </p>
-    <div class="services-contact">
-      <a href="https://wa.me/6281384548488" class="services-btn">
-        <i class="fa-brands fa-whatsapp"></i> 0813-8454-8488
-      </a>
-      <a href="mailto:derisiswarads@gmail.com" class="services-btn services-btn-outline">
-        <i class="fa-solid fa-envelope"></i> derisiswarads@gmail.com
-      </a>
+  <!-- Modal 1: Project Abstract & Identification Viewer -->
+  <div class="ec-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+    <div class="ec-modal__dialog">
+      <button type="button" class="ec-modal__close" data-close-modal aria-label="Close modal">×</button>
+      <div id="project-modal-body"></div>
     </div>
   </div>
-</div>
 
-
-
-</main> <!-- /main -->
-<script id="quarto-html-after-body" type="application/javascript">
-  window.document.addEventListener("DOMContentLoaded", function (event) {
-    // Ensure there is a toggle, if there isn't float one in the top right
-    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
-      const i = window.document.createElement("i");
-      i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
-    }
-    setColorSchemeToggle(hasAlternateSentinel())
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
-    const isCodeAnnotation = (el) => {
-      for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
-          return true;
-        }
-      }
-      return false;
-    }
-    const onCopySuccess = function(e) {
-      // button target
-      const button = e.trigger;
-      // don't keep focus
-      button.blur();
-      // flash "checked"
-      button.classList.add('code-copy-button-checked');
-      var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Disalin!");
-      let tooltip;
-      if (window.bootstrap) {
-        button.setAttribute("data-bs-toggle", "tooltip");
-        button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Disalin!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
-            customClass: "code-copy-button-tooltip",
-            offset: [0, -8]});
-        tooltip.show();    
-      }
-      setTimeout(function() {
-        if (tooltip) {
-          tooltip.hide();
-          button.removeAttribute("data-bs-title");
-          button.removeAttribute("data-bs-toggle");
-          button.removeAttribute("data-bs-placement");
-        }
-        button.setAttribute("title", currentTitle);
-        button.classList.remove('code-copy-button-checked');
-      }, 1000);
-      // clear code selection
-      e.clearSelection();
-    }
-    const getTextToCopy = function(trigger) {
-      const outerScaffold = trigger.parentElement.cloneNode(true);
-      const codeEl = outerScaffold.querySelector('code');
-      for (const childEl of codeEl.children) {
-        if (isCodeAnnotation(childEl)) {
-          childEl.remove();
-        }
-      }
-      return codeEl.innerText;
-    }
-    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
-      text: getTextToCopy
-    });
-    clipboard.on('success', onCopySuccess);
-    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
-      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
-        text: getTextToCopy,
-        container: window.document.getElementById('quarto-embedded-source-code-modal')
-      });
-      clipboardModal.on('success', onCopySuccess);
-    }
-      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
-      var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/derisiswara\.art");
-      var isInternal = (href) => {
-          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
-      }
-      // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
-      for (var i=0; i<links.length; i++) {
-        const link = links[i];
-        if (!isInternal(link.href)) {
-          // undo the damage that might have been done by quarto-nav.js in the case of
-          // links that we want to consider external
-          if (link.dataset.originalHref !== undefined) {
-            link.href = link.dataset.originalHref;
-          }
-        }
-      }
-    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
-      const config = {
-        allowHTML: true,
-        maxWidth: 500,
-        delay: 100,
-        arrow: false,
-        appendTo: function(el) {
-            return el.parentElement;
-        },
-        interactive: true,
-        interactiveBorder: 10,
-        theme: 'quarto',
-        placement: 'bottom-start',
-      };
-      if (contentFn) {
-        config.content = contentFn;
-      }
-      if (onTriggerFn) {
-        config.onTrigger = onTriggerFn;
-      }
-      if (onUntriggerFn) {
-        config.onUntrigger = onUntriggerFn;
-      }
-      window.tippy(el, config); 
-    }
-    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
-    for (var i=0; i<noterefs.length; i++) {
-      const ref = noterefs[i];
-      tippyHover(ref, function() {
-        // use id or data attribute instead here
-        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
-        try { href = new URL(href).hash; } catch {}
-        const id = href.replace(/^#\/?/, "");
-        const note = window.document.getElementById(id);
-        if (note) {
-          return note.innerHTML;
-        } else {
-          return "";
-        }
-      });
-    }
-    const xrefs = window.document.querySelectorAll('a.quarto-xref');
-    const processXRef = (id, note) => {
-      // Strip column container classes
-      const stripColumnClz = (el) => {
-        el.classList.remove("page-full", "page-columns");
-        if (el.children) {
-          for (const child of el.children) {
-            stripColumnClz(child);
-          }
-        }
-      }
-      stripColumnClz(note)
-      if (id === null || id.startsWith('sec-')) {
-        // Special case sections, only their first couple elements
-        const container = document.createElement("div");
-        if (note.children && note.children.length > 2) {
-          container.appendChild(note.children[0].cloneNode(true));
-          for (let i = 1; i < note.children.length; i++) {
-            const child = note.children[i];
-            if (child.tagName === "P" && child.innerText === "") {
-              continue;
-            } else {
-              container.appendChild(child.cloneNode(true));
-              break;
-            }
-          }
-          if (window.Quarto?.typesetMath) {
-            window.Quarto.typesetMath(container);
-          }
-          return container.innerHTML
-        } else {
-          if (window.Quarto?.typesetMath) {
-            window.Quarto.typesetMath(note);
-          }
-          return note.innerHTML;
-        }
-      } else {
-        // Remove any anchor links if they are present
-        const anchorLink = note.querySelector('a.anchorjs-link');
-        if (anchorLink) {
-          anchorLink.remove();
-        }
-        if (window.Quarto?.typesetMath) {
-          window.Quarto.typesetMath(note);
-        }
-        if (note.classList.contains("callout")) {
-          return note.outerHTML;
-        } else {
-          return note.innerHTML;
-        }
-      }
-    }
-    for (var i=0; i<xrefs.length; i++) {
-      const xref = xrefs[i];
-      tippyHover(xref, undefined, function(instance) {
-        instance.disable();
-        let url = xref.getAttribute('href');
-        let hash = undefined; 
-        if (url.startsWith('#')) {
-          hash = url;
-        } else {
-          try { hash = new URL(url).hash; } catch {}
-        }
-        if (hash) {
-          const id = hash.replace(/^#\/?/, "");
-          const note = window.document.getElementById(id);
-          if (note !== null) {
-            try {
-              const html = processXRef(id, note.cloneNode(true));
-              instance.setContent(html);
-            } finally {
-              instance.enable();
-              instance.show();
-            }
-          } else {
-            // See if we can fetch this
-            fetch(url.split('#')[0])
-            .then(res => res.text())
-            .then(html => {
-              const parser = new DOMParser();
-              const htmlDoc = parser.parseFromString(html, "text/html");
-              const note = htmlDoc.getElementById(id);
-              if (note !== null) {
-                const html = processXRef(id, note);
-                instance.setContent(html);
-              } 
-            }).finally(() => {
-              instance.enable();
-              instance.show();
-            });
-          }
-        } else {
-          // See if we can fetch a full url (with no hash to target)
-          // This is a special case and we should probably do some content thinning / targeting
-          fetch(url)
-          .then(res => res.text())
-          .then(html => {
-            const parser = new DOMParser();
-            const htmlDoc = parser.parseFromString(html, "text/html");
-            const note = htmlDoc.querySelector('main.content');
-            if (note !== null) {
-              // This should only happen for chapter cross references
-              // (since there is no id in the URL)
-              // remove the first header
-              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
-                note.children[0].remove();
-              }
-              const html = processXRef(null, note);
-              instance.setContent(html);
-            } 
-          }).finally(() => {
-            instance.enable();
-            instance.show();
-          });
-        }
-      }, function(instance) {
-      });
-    }
-        let selectedAnnoteEl;
-        const selectorForAnnotation = ( cell, annotation) => {
-          let cellAttr = 'data-code-cell="' + cell + '"';
-          let lineAttr = 'data-code-annotation="' +  annotation + '"';
-          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
-          return selector;
-        }
-        const selectCodeLines = (annoteEl) => {
-          const doc = window.document;
-          const targetCell = annoteEl.getAttribute("data-target-cell");
-          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
-          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
-          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
-          const lineIds = lines.map((line) => {
-            return targetCell + "-" + line;
-          })
-          let top = null;
-          let height = null;
-          let parent = null;
-          if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
-            }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
-            }
-            selectedAnnoteEl = annoteEl;
-          }
-        };
-        const unselectCodeLines = () => {
-          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
-          elementsIds.forEach((elId) => {
-            const div = window.document.getElementById(elId);
-            if (div) {
-              div.remove();
-            }
-          });
-          selectedAnnoteEl = undefined;
-        };
-          // Handle positioning of the toggle
-      window.addEventListener(
-        "resize",
-        throttle(() => {
-          elRect = undefined;
-          if (selectedAnnoteEl) {
-            selectCodeLines(selectedAnnoteEl);
-          }
-        }, 10)
-      );
-      function throttle(fn, ms) {
-      let throttle = false;
-      let timer;
-        return (...args) => {
-          if(!throttle) { // first call gets through
-              fn.apply(this, args);
-              throttle = true;
-          } else { // all the others get throttled
-              if(timer) clearTimeout(timer); // cancel #2
-              timer = setTimeout(() => {
-                fn.apply(this, args);
-                timer = throttle = false;
-              }, ms);
-          }
-        };
-      }
-        // Attach click handler to the DT
-        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
-        for (const annoteDlNode of annoteDls) {
-          annoteDlNode.addEventListener('click', (event) => {
-            const clickedEl = event.target;
-            if (clickedEl !== selectedAnnoteEl) {
-              unselectCodeLines();
-              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
-              if (activeEl) {
-                activeEl.classList.remove('code-annotation-active');
-              }
-              selectCodeLines(clickedEl);
-              clickedEl.classList.add('code-annotation-active');
-            } else {
-              // Unselect the line
-              unselectCodeLines();
-              clickedEl.classList.remove('code-annotation-active');
-            }
-          });
-        }
-    const findCites = (el) => {
-      const parentEl = el.parentElement;
-      if (parentEl) {
-        const cites = parentEl.dataset.cites;
-        if (cites) {
-          return {
-            el,
-            cites: cites.split(' ')
-          };
-        } else {
-          return findCites(el.parentElement)
-        }
-      } else {
-        return undefined;
-      }
-    };
-    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
-    for (var i=0; i<bibliorefs.length; i++) {
-      const ref = bibliorefs[i];
-      const citeInfo = findCites(ref);
-      if (citeInfo) {
-        tippyHover(citeInfo.el, function() {
-          var popup = window.document.createElement('div');
-          citeInfo.cites.forEach(function(cite) {
-            var citeDiv = window.document.createElement('div');
-            citeDiv.classList.add('hanging-indent');
-            citeDiv.classList.add('csl-entry');
-            var biblioDiv = window.document.getElementById('ref-' + cite);
-            if (biblioDiv) {
-              citeDiv.innerHTML = biblioDiv.innerHTML;
-            }
-            popup.appendChild(citeDiv);
-          });
-          return popup.innerHTML;
-        });
-      }
-    }
-  });
-  </script>
-</div> <!-- /content -->
-<footer class="footer">
-  <div class="nav-footer">
-    <div class="nav-footer-left">
-<p><span class="faux-block"><i class="fa-solid fa-copyright" aria-label="copyright"></i> 2025–2026 Deri Siswara</span></p>
-</div>   
-    <div class="nav-footer-center">
-<p><a href="https://github.com/derisiswara"><i class="fa-brands fa-github" aria-label="github"></i> GitHub</a> · <a href="https://www.linkedin.com/in/derisiswara/"><i class="fa-brands fa-linkedin" aria-label="linkedin"></i> LinkedIn</a> · <a href="https://scholar.google.co.id/citations?user=NNhhI5IAAAAJ&amp;hl=en"><i class="ai  ai-google-scholar"></i> Scholar</a> · <a href="mailto:derisiswarads@gmail.com"><i class="fa-solid fa-envelope" aria-label="envelope"></i> Email</a></p>
-</div>
-    <div class="nav-footer-right">
-<p><span class="faux-block">Dibuat dengan <a href="https://quarto.org/">Quarto</a> | <a href="https://github.com/derisiswara/derisiswara.github.io"><i class="fa-brands fa-github" aria-label="github"></i> Source</a></span></p>
-</div>
+  <!-- Modal 2: Quick Printable CV Modal -->
+  <div class="ec-modal" id="cv-modal" role="dialog" aria-modal="true" aria-labelledby="cv-title">
+    <div class="ec-modal__dialog">
+      <button type="button" class="ec-modal__close ec-no-print" data-close-modal aria-label="Close modal">×</button>
+      <div id="cv-modal-body"></div>
+    </div>
   </div>
-</footer>
 
+  <!-- Toast Feedback -->
+  <div class="ec-toast" id="toast" role="status" aria-live="polite"></div>
 
-
-
-</body></html>
+  <script defer src="js/illustrations.js?v=5"></script>
+  <script defer src="js/data.js?v=5"></script>
+  <script defer src="js/app.js?v=5"></script>
+</body>
+</html>
