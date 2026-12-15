@@ -14,13 +14,13 @@ Open **one file**: `docs/js/data.js`
 
 ## 2. How to Preview Locally
 ```powershell
-.\preview.ps1
+.\preview.cmd
 ```
-Opens `http://127.0.0.1:8123` immediately in your browser.
+Opens `http://127.0.0.1:8123` immediately in your browser (or double-click `preview.cmd` in File Explorer).
 
 ## 3. How to Publish Live (1 Command)
 ```powershell
-.\publish.ps1 "Add new paper or project"
+.\publish.cmd "Add new paper or project"
 ```
 This script automatically:
 1. Validates JS syntax (`node --check`) so you never push a broken script

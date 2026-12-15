@@ -26,7 +26,7 @@ if ($match.Success) {
 }
 
 Write-Host "3/4 Staging & committing changes..." -ForegroundColor Cyan
-git add docs/index.html docs/css/ docs/js/ README.md MAINTAINING.md preview.ps1 publish.ps1
+git add docs/index.html docs/css/ docs/js/ README.md MAINTAINING.md preview.ps1 publish.ps1 preview.cmd publish.cmd
 $status = git status --porcelain
 if (-not $status) {
   Write-Host "No changes to publish." -ForegroundColor Yellow
