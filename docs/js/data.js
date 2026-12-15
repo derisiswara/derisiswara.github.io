@@ -24,7 +24,7 @@ window.PORTFOLIO_DATA = {
     whatsapp: "https://wa.me/6281384548488",
     whatsappDisplay: "+62 813-8454-8488",
     cvPdf: "https://derisiswara.github.io/cv/cv.pdf?v=202612",
-    cvAcademicPdf: "https://derisiswara.github.io/cv/cv_academic_en.pdf?v=202612",
+    cvAcademicPdf: "https://derisiswara.github.io/cv/cv_academic_en.pdf?v=202612b",
     links: {
       scholar: "https://scholar.google.co.id/citations?user=NNhhI5IAAAAJ&hl=en",
       github: "https://github.com/derisiswara",
@@ -299,7 +299,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       year: "2022",
-      citation: "Customer Classification & Sectoral Credit Risk Mapping (IPB University & PT Pegadaian — Logistic default model, 85% accuracy on 50K+ records, GARCH & clustering) · Green vs. Conventional Stock Volatility Spillovers · Regional Development Studies (Depok & South Kalimantan).",
+      citation: "APEC Project SCSC 08 2020T: Smart City Standards Assessment (4 Major Indonesian Cities) · PT Pegadaian Credit Risk & Sector Mapping (Logistic PD model, 85% accuracy on 50K+ records) · Green vs. Conventional Stock Volatility Spillovers.",
       url: "https://derisiswara.github.io/cv/cv_academic_en.pdf?v=202612"
     },
     {
@@ -308,8 +308,8 @@ window.PORTFOLIO_DATA = {
       url: "https://doi.org/10.24252/ecc.v9i2.32194"
     },
     {
-      year: "2021",
-      citation: "Warehouse Receipt System (SRG) Feasibility for Chili & Tobacco · YESS Rural Youth Survey (4 West Java Regencies) & Difference-in-Differences Baseline Impact Assessment (East Lombok) · Siswara, D., Effendi, J., & Muthoharroh, M. (2021), Al-Iqtishad, 13(1), 1–16.",
+      year: "2020–21",
+      citation: "BAPPEBTI Ministry of Trade SRG Feasibility (Chili & Tobacco) · Ministry of Agriculture (BPPSDMP) & UN IFAD YESS Programme Baseline Survey (4 Regencies) · Siswara, D., Effendi, J., & Muthoharroh, M. (2021), Al-Iqtishad, 13(1), 1–16.",
       url: "https://doi.org/10.15408/aiq.v13i1.20820"
     }
   ],
@@ -455,9 +455,9 @@ window.PORTFOLIO_DATA = {
     },
     {
       period: "Sep 2016 — Aug 2020",
-      role: "B.Econ. in Islamic Economics",
-      org: "IPB University · ICIEF 2020 Oral Presenter & 5× 1st Place National Winner",
-      note: "Thesis: Stock Market Integration using ARDL. 1st Place awards in Paper Semesta, Paper UMY, Business Plan Unpad, National Essay Book Fair, and SEO."
+      role: "B.Econ. in Islamic Economics (Cum Laude)",
+      org: "IPB University · Best Paper IIUM Malaysia (2019) · ICIEF IZU Turkey (2020)",
+      note: "Thesis: Stock Market Integration using ARDL. Oral Presenter at 12th ICIEF (Istanbul, Turkey, Jun 2020), Best Paper at IIEC (IIUM Malaysia, 2019), and 8× 1st Place National Winner."
     }
   ],
 
