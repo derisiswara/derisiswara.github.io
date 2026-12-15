@@ -200,6 +200,56 @@ window.PORTFOLIO_DATA = {
       }
     },
     {
+      id: "irio-34prov",
+      title: "Inter-Regional Input-Output (IRIO) 34-Province Shock & Fiscal Modelling",
+      authors: "Deri Siswara · Regional Macroeconomics & Fiscal Research",
+      category: "policy",
+      categoryLabel: "Macro & Regional",
+      status: "2026 · 34 Provinces × 17/52 Sectors",
+      method: "Leontief IRIO",
+      metricLabel: "Spatial Scope",
+      metricValue: "34 Prov",
+      metricNote: "17 & 52 sectoral linkages",
+      tools: ["R", "Python", "IRIO Matrices", "Regional Shocks"],
+      summary: "Constructs 34-province × 17/52-sector Leontief Inter-Regional Input-Output matrices to trace multi-regional cost-push energy shocks and fiscal transfer spillovers across Indonesia.",
+      abstract: "Maps domestic inter-provincial production linkages using Indonesia’s 34-province Inter-Regional Input-Output (IRIO) tables to quantify direct, indirect, and inter-regional spillover multipliers from commodity/energy cost-push shocks and subnational fiscal transfers.",
+      specification: "\\Delta \\mathbf{x} = (\\mathbf{I} - \\mathbf{A})^{-1}\\,\\Delta \\mathbf{f}, \\qquad \\Delta \\mathbf{p} = (\\mathbf{I} - \\mathbf{A}')^{-1}\\,\\Delta \\mathbf{v}",
+      identification: "Quantity-side Leontief demand multipliers paired with price-side cost-push pass-through decomposition across intra-regional and inter-regional spillover blocks.",
+      accent: "yellow",
+      vizType: "panel",
+      links: {
+        primaryLabel: "Discuss Methodology",
+        primaryUrl: "#contact",
+        codeLabel: "Full Academic CV ↗",
+        codeUrl: "https://derisiswara.github.io/cv/cv_academic_en.pdf?v=202612"
+      }
+    },
+    {
+      id: "gee-ntl-spatial",
+      title: "Subnational Economic Activity via Satellite Nighttime Lights (GEE)",
+      authors: "Deri Siswara · Remote Sensing & Spatial Econometrics",
+      category: "publications",
+      categoryLabel: "Working Research",
+      status: "2026 · VIIRS Satellite + Spatial Panel",
+      method: "GEE NTL + Spatial",
+      metricLabel: "Data Source",
+      metricValue: "VIIRS NTL",
+      metricNote: "Google Earth Engine + BPS",
+      tools: ["Google Earth Engine", "R (splm)", "Python", "Spatial Panel"],
+      summary: "Combines VIIRS satellite Nighttime Lights imagery from Google Earth Engine with spatial panel econometrics to proxy and nowcast subnational economic activity.",
+      abstract: "Integrates high-resolution VIIRS Nighttime Lights radiance extracted via Google Earth Engine with subnational economic accounts to evaluate spatial spillovers and monitor regional growth dynamics where official statistics arrive with a lag.",
+      specification: "\\ln Y_{it} = \\alpha_i + \\gamma_t + \\rho W \\ln Y_{it} + \\beta \\ln \\text{NTL}_{it} + \\varepsilon_{it}",
+      identification: "Two-way fixed effects Spatial Durbin / SAR panel specifications correcting for inter-district spatial dependence and satellite sensor calibration drift.",
+      accent: "blue",
+      vizType: "did",
+      links: {
+        primaryLabel: "Discuss Research",
+        primaryUrl: "#contact",
+        codeLabel: "Full Academic CV ↗",
+        codeUrl: "https://derisiswara.github.io/cv/cv_academic_en.pdf?v=202612"
+      }
+    },
+    {
       id: "grangertdyigraph",
       title: "grangertdyigraph: Toda-Yamamoto Causality Networks in R",
       authors: "Deri Siswara (Author & Maintainer)",
@@ -249,12 +299,17 @@ window.PORTFOLIO_DATA = {
     },
     {
       year: "2022",
+      citation: "Customer Classification & Sectoral Credit Risk Mapping (IPB University & PT Pegadaian — Logistic default model, 85% accuracy on 50K+ records, GARCH & clustering) · Green vs. Conventional Stock Volatility Spillovers · Regional Development Studies (Depok & South Kalimantan).",
+      url: "https://derisiswara.github.io/cv/cv_academic_en.pdf?v=202612"
+    },
+    {
+      year: "2022",
       citation: "Siswara, D., Siahaan, D. R. N., Fitrianto, A., Sartono, B., & Oktarina, S. D. Regional Tourism Development in Nusa Tenggara Barat: Maximizing Local Economic Development. EcceS, 9(2), 107–127.",
       url: "https://doi.org/10.24252/ecc.v9i2.32194"
     },
     {
       year: "2021",
-      citation: "Siswara, D., Effendi, J., & Muthoharroh, M. The Integration of Islamic Stock Markets of OIC Countries in China Stock Market Crisis and US-China Trade War. Al-Iqtishad, 13(1), 1–16.",
+      citation: "Warehouse Receipt System (SRG) Feasibility for Chili & Tobacco · YESS Rural Youth Survey (4 West Java Regencies) & Difference-in-Differences Baseline Impact Assessment (East Lombok) · Siswara, D., Effendi, J., & Muthoharroh, M. (2021), Al-Iqtishad, 13(1), 1–16.",
       url: "https://doi.org/10.15408/aiq.v13i1.20820"
     }
   ],
@@ -394,15 +449,15 @@ window.PORTFOLIO_DATA = {
     },
     {
       period: "Sep 2021 — Aug 2024",
-      role: "M.Sc. in Statistics & Data Science",
-      org: "IPB University · Bogor",
-      note: "Thesis: Stock Market Early Warning using Deep Learning (RNN, LSTM, GRU, RF & XGBoost on ASEAN-5 markets)."
+      role: "M.Sc. in Statistics & Data Science (+ Assistant Lecturer)",
+      org: "IPB University · Jabar Future Leaders Scholar (JFLS)",
+      note: "Thesis: Stock Market Early Warning using Deep Learning (ASEAN-5). Assisted 5 courses (Econometrics I & II, Quantitative Methods, Empirical Finance, Doctoral Panel Data)."
     },
     {
       period: "Sep 2016 — Aug 2020",
       role: "B.Econ. in Islamic Economics",
-      org: "IPB University · Bogor",
-      note: "Thesis: Stock Market Integration using the ARDL Approach (OIC Islamic stock markets during global trade shocks)."
+      org: "IPB University · ICIEF 2020 Oral Presenter & 5× 1st Place National Winner",
+      note: "Thesis: Stock Market Integration using ARDL. 1st Place awards in Paper Semesta, Paper UMY, Business Plan Unpad, National Essay Book Fair, and SEO."
     }
   ],
 
@@ -436,10 +491,10 @@ window.PORTFOLIO_DATA = {
       url: "https://derisiswara.github.io/tutorial/"
     },
     {
-      date: "2025",
-      tag: "Central Bank",
-      title: "Studi Anomali & Analisis Outlier Data Perbankan",
-      org: "Bank Indonesia · 7+ Statistical Methods",
+      date: "2021–2025",
+      tag: "Institutional IHT",
+      title: "Econometrics & R Training: BI Institute, Kemenkeu DJA & Kemendag",
+      org: "In-House Training (VAR/VECM, ARIMA, ARCH-GARCH, Panel & Outliers)",
       url: "https://derisiswara.github.io/bi-banking-outlier-analysis/"
     },
     {
